@@ -17,7 +17,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [ ] [Dark Redstone](https://www.curseforge.com/minecraft/mc-mods/darkredstone)
 - [x] [Diet Hoppers](https://www.curseforge.com/minecraft/mc-mods/diet-hoppers)
 - [ ] [Ding](https://www.curseforge.com/minecraft/mc-mods/ding)
-- [ ] [DupeFix Project](https://www.curseforge.com/minecraft/mc-mods/dupefix-project)
+- [ ] ~~[DupeFix Project](https://www.curseforge.com/minecraft/mc-mods/dupefix-project)~~
 - [ ] [Easy Breeding](https://www.curseforge.com/minecraft/mc-mods/easy-breeding)
 - [ ] [EigenCraft Unofficial Patch](https://github.com/mrgrim/MUP)
 - [ ] [Enable Cheats](https://www.curseforge.com/minecraft/mc-mods/enable-cheats)
@@ -44,7 +44,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [ ] [RandomTweaks](https://www.curseforge.com/minecraft/mc-mods/randomtweaks)
 - [ ] [Reach Fix](https://www.curseforge.com/minecraft/mc-mods/reach-fix)
 - [ ] [Sit](https://www.curseforge.com/minecraft/mc-mods/sit)
-- [ ] [Sledgehammer](https://www.curseforge.com/minecraft/mc-mods/sledgehammer)
+- [ ] ~~[Sledgehammer](https://www.curseforge.com/minecraft/mc-mods/sledgehammer)~~
 - [ ] [Smooth Scrolling Everywhere (Forge)](https://www.curseforge.com/minecraft/mc-mods/smooth-scrolling-everywhere)
 - [ ] [Sound Device Options](https://www.curseforge.com/minecraft/mc-mods/more-sound-config)
 - [ ] [Stupid Horse Stand Still](https://www.curseforge.com/minecraft/mc-mods/stupid-horse-stand-still)
@@ -53,4 +53,4 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [ ] [Toast Control](https://www.curseforge.com/minecraft/mc-mods/toast-control)
 - [ ] [Villager Mantle Fix](https://www.curseforge.com/minecraft/mc-mods/villager-mantle-fix)
 - [ ] [Yet Another Recipe Conflict Fixer (YARCF)](https://www.curseforge.com/minecraft/mc-mods/yarcf)
-- [ ] [燐/Hesperus](https://www.curseforge.com/minecraft/mc-mods/hesperus)
+- [ ] ~~[燐/Hesperus](https://www.curseforge.com/minecraft/mc-mods/hesperus)~~
