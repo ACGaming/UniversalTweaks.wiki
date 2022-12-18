@@ -6,6 +6,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [ ] [Better Ping Display](https://www.curseforge.com/minecraft/mc-mods/better-ping-display)
 - [ ] [Better Placement](https://www.curseforge.com/minecraft/mc-mods/better-placement)
 - [ ] [BetterFps](https://www.curseforge.com/minecraft/mc-mods/betterfps)
+- [ ] [BlockDelayRemover](https://github.com/CleanroomMC/BlockDelayRemover)
 - [ ] [BlockDispenser](https://www.curseforge.com/minecraft/mc-mods/blockdispenser)
 - [x] [BlockFire](https://modrinth.com/mod/blockfire)
 - [ ] [Born in a Barn](https://www.curseforge.com/minecraft/mc-mods/born-in-a-barn)
