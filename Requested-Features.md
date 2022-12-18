@@ -13,7 +13,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [x] [ChunkGenLimiter](https://www.curseforge.com/minecraft/mc-mods/chunkgenlimited)
 - [x] [Classic Combat](https://www.curseforge.com/minecraft/mc-mods/classic-combat)
 - [ ] [Client Tweaks](https://www.curseforge.com/minecraft/mc-mods/client-tweaks)
-- [ ] [DEUF - Duplicate Entity UUID Fix](https://www.curseforge.com/minecraft/mc-mods/deuf-duplicate-entity-uuid-fix)
+- [x] [DEUF - Duplicate Entity UUID Fix](https://www.curseforge.com/minecraft/mc-mods/deuf-duplicate-entity-uuid-fix)
 - [ ] [Dark Redstone](https://www.curseforge.com/minecraft/mc-mods/darkredstone)
 - [x] [Diet Hoppers](https://www.curseforge.com/minecraft/mc-mods/diet-hoppers)
 - [ ] [Ding](https://www.curseforge.com/minecraft/mc-mods/ding)
