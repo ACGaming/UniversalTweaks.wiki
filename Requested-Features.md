@@ -40,6 +40,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [x] [No Night Vision Flashing](https://www.curseforge.com/minecraft/mc-mods/no-nv-flash)
 - [ ] [NoFog](https://www.curseforge.com/minecraft/mc-mods/nofog)
 - [ ] [Pack Crash Info](https://www.curseforge.com/minecraft/mc-mods/pack-crash-info)
+- [ ] [Raw Mouse Input](https://www.curseforge.com/minecraft/mc-mods/raw-input-1-12-2)
 - [ ] [RLTweaker2](https://www.curseforge.com/minecraft/mc-mods/rltweaker2)
 - [ ] [RandomPatches (Forge)](https://www.curseforge.com/minecraft/mc-mods/randompatches-forge)
 - [ ] [RandomTweaks](https://www.curseforge.com/minecraft/mc-mods/randomtweaks)
