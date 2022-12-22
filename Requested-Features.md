@@ -32,6 +32,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [ ] [Item Damage Rebalancer](https://www.curseforge.com/minecraft/mc-mods/item-damage-rebalancer)
 - [ ] [Just Sleep](https://www.curseforge.com/minecraft/mc-mods/just-sleep)
 - [ ] [KleeSlabs](https://www.curseforge.com/minecraft/mc-mods/kleeslabs)
+- [ ] [Lapis Stays in the Enchanting Table](https://www.curseforge.com/minecraft/mc-mods/lapis-stays-in-the-enchanting-table)
 - [ ] [Main Menu Scale](https://www.curseforge.com/minecraft/mc-mods/main-menu-scale)
 - [ ] [Mite2Shulker](https://www.curseforge.com/minecraft/mc-mods/mite2shulker)
 - [ ] [More Overlays](https://www.curseforge.com/minecraft/mc-mods/more-overlays)
