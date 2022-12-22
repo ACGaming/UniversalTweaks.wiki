@@ -21,7 +21,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [ ] ~~[DupeFix Project](https://www.curseforge.com/minecraft/mc-mods/dupefix-project)~~
 - [ ] [Easy Breeding](https://www.curseforge.com/minecraft/mc-mods/easy-breeding)
 - [ ] [EigenCraft Unofficial Patch](https://github.com/mrgrim/MUP)
-- [ ] [Enable Cheats](https://www.curseforge.com/minecraft/mc-mods/enable-cheats)
+- [x] [Enable Cheats](https://www.curseforge.com/minecraft/mc-mods/enable-cheats)
 - [ ] [Enchantment Descriptions](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)
 - [x] [Entity Desync Fix](https://www.curseforge.com/minecraft/mc-mods/entity-desync-fix)
 - [x] [Entity NaN Health Fix](https://www.curseforge.com/minecraft/mc-mods/entity-nan-health-fix)
