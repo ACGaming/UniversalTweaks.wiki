@@ -50,7 +50,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [ ] ~~[Sledgehammer](https://www.curseforge.com/minecraft/mc-mods/sledgehammer)~~
 - [ ] [Smooth Scrolling Everywhere (Forge)](https://www.curseforge.com/minecraft/mc-mods/smooth-scrolling-everywhere)
 - [ ] [Sound Device Options](https://www.curseforge.com/minecraft/mc-mods/more-sound-config)
-- [ ] [Stupid Horse Stand Still](https://www.curseforge.com/minecraft/mc-mods/stupid-horse-stand-still)
+- [x] [Stupid Horse Stand Still](https://www.curseforge.com/minecraft/mc-mods/stupid-horse-stand-still)
 - [x] [SwingThroughGrass](https://www.curseforge.com/minecraft/mc-mods/swingthroughgrass)
 - [ ] [TipTheScales](https://www.curseforge.com/minecraft/mc-mods/tipthescales)
 - [ ] [Toast Control](https://www.curseforge.com/minecraft/mc-mods/toast-control)
