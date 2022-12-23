@@ -54,6 +54,6 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [x] [SwingThroughGrass](https://www.curseforge.com/minecraft/mc-mods/swingthroughgrass)
 - [ ] [TipTheScales](https://www.curseforge.com/minecraft/mc-mods/tipthescales)
 - [ ] [Toast Control](https://www.curseforge.com/minecraft/mc-mods/toast-control)
-- [ ] [Villager Mantle Fix](https://www.curseforge.com/minecraft/mc-mods/villager-mantle-fix)
+- [x] [Villager Mantle Fix](https://www.curseforge.com/minecraft/mc-mods/villager-mantle-fix)
 - [ ] [Yet Another Recipe Conflict Fixer (YARCF)](https://www.curseforge.com/minecraft/mc-mods/yarcf)
 - [ ] ~~[燐/Hesperus](https://www.curseforge.com/minecraft/mc-mods/hesperus)~~
