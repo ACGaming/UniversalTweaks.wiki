@@ -19,7 +19,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [x] [Diet Hoppers](https://www.curseforge.com/minecraft/mc-mods/diet-hoppers)
 - [ ] [Ding](https://www.curseforge.com/minecraft/mc-mods/ding)
 - [ ] ~~[DupeFix Project](https://www.curseforge.com/minecraft/mc-mods/dupefix-project)~~
-- [ ] [Easy Breeding](https://www.curseforge.com/minecraft/mc-mods/easy-breeding)
+- [x] [Easy Breeding](https://www.curseforge.com/minecraft/mc-mods/easy-breeding)
 - [ ] [EigenCraft Unofficial Patch](https://github.com/mrgrim/MUP)
 - [x] [Enable Cheats](https://www.curseforge.com/minecraft/mc-mods/enable-cheats)
 - [ ] [Enchantment Descriptions](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)
