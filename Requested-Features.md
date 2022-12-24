@@ -17,7 +17,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [x] [DEUF - Duplicate Entity UUID Fix](https://www.curseforge.com/minecraft/mc-mods/deuf-duplicate-entity-uuid-fix)
 - [x] [Dark Redstone](https://www.curseforge.com/minecraft/mc-mods/darkredstone)
 - [x] [Diet Hoppers](https://www.curseforge.com/minecraft/mc-mods/diet-hoppers)
-- [ ] [Ding](https://www.curseforge.com/minecraft/mc-mods/ding)
+- [x] [Ding](https://www.curseforge.com/minecraft/mc-mods/ding)
 - [ ] ~~[DupeFix Project](https://www.curseforge.com/minecraft/mc-mods/dupefix-project)~~
 - [x] [Easy Breeding](https://www.curseforge.com/minecraft/mc-mods/easy-breeding)
 - [ ] [EigenCraft Unofficial Patch](https://github.com/mrgrim/MUP)
