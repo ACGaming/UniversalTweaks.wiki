@@ -46,6 +46,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [ ] [RandomPatches (Forge)](https://www.curseforge.com/minecraft/mc-mods/randompatches-forge)
 - [ ] [RandomTweaks](https://www.curseforge.com/minecraft/mc-mods/randomtweaks)
 - [ ] [Reach Fix](https://www.curseforge.com/minecraft/mc-mods/reach-fix)
+- [ ] [Simple Sweep](https://www.curseforge.com/minecraft/mc-mods/simple-sweep)
 - [ ] [Sit](https://www.curseforge.com/minecraft/mc-mods/sit)
 - [ ] ~~[Sledgehammer](https://www.curseforge.com/minecraft/mc-mods/sledgehammer)~~
 - [x] [Smooth Scrolling Everywhere (Forge)](https://www.curseforge.com/minecraft/mc-mods/smooth-scrolling-everywhere)
