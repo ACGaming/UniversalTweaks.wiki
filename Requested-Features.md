@@ -29,6 +29,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 - [ ] [FastWorkbench](https://www.curseforge.com/minecraft/mc-mods/fastworkbench)
 - [x] [Frame Void Patch (MC-59363)](https://www.curseforge.com/minecraft/mc-mods/frame-void-patch-mc-59363)
 - [ ] [Friendermite](https://www.curseforge.com/minecraft/mc-mods/friendermite)
+- [ ] [Grimoire Mixins](https://github.com/CrucibleMC/Grimoire-Mixins-1.12.2)
 - [ ] [Item Damage Rebalancer](https://www.curseforge.com/minecraft/mc-mods/item-damage-rebalancer)
 - [ ] [Just Sleep](https://www.curseforge.com/minecraft/mc-mods/just-sleep)
 - [ ] [KleeSlabs](https://www.curseforge.com/minecraft/mc-mods/kleeslabs)
