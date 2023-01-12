@@ -5,7 +5,6 @@ Open:
 - [ ] [AlwaysEat](https://www.curseforge.com/minecraft/mc-mods/alwayseat)
 - [ ] [Better Biome Blend](https://www.curseforge.com/minecraft/mc-mods/better-biome-blend)
 - [ ] [Better Invisibility](https://www.curseforge.com/minecraft/mc-mods/better-invisibility)
-- [ ] [Better Invisibility](https://www.curseforge.com/minecraft/mc-mods/better-invisibility)
 - [ ] [Better Ping Display](https://www.curseforge.com/minecraft/mc-mods/better-ping-display)
 - [ ] [Better Placement](https://www.curseforge.com/minecraft/mc-mods/better-placement)
 - [ ] [BetterFps](https://www.curseforge.com/minecraft/mc-mods/betterfps)
