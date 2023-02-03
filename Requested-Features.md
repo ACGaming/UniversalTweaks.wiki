@@ -3,6 +3,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 Open:
 - [ ] [AI Reducer](https://www.curseforge.com/minecraft/mc-mods/ai-reducer)
 - [ ] [AlwaysEat](https://www.curseforge.com/minecraft/mc-mods/alwayseat)
+- [ ] [Armor Points ++ / Health Stacking](https://www.curseforge.com/minecraft/mc-mods/armorpoints)
 - [ ] [Better Biome Blend](https://www.curseforge.com/minecraft/mc-mods/better-biome-blend)
 - [ ] [Better Invisibility](https://www.curseforge.com/minecraft/mc-mods/better-invisibility)
 - [ ] [Better Ping Display](https://www.curseforge.com/minecraft/mc-mods/better-ping-display)
