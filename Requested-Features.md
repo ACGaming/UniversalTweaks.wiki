@@ -46,7 +46,6 @@ Open:
 - [ ] [Simple Sweep](https://www.curseforge.com/minecraft/mc-mods/simple-sweep)
 - [ ] [Sit](https://www.curseforge.com/minecraft/mc-mods/sit)
 - [ ] [Sound Device Options](https://www.curseforge.com/minecraft/mc-mods/more-sound-config)
-- [ ] [Tinkers OreDict Cache](https://www.curseforge.com/minecraft/mc-mods/tinkers-oredict-cache)
 - [ ] [TipTheScales](https://www.curseforge.com/minecraft/mc-mods/tipthescales)
 - [ ] [Toast Control](https://www.curseforge.com/minecraft/mc-mods/toast-control)
 - [ ] [Yet Another Recipe Conflict Fixer (YARCF)](https://www.curseforge.com/minecraft/mc-mods/yarcf)
@@ -68,6 +67,7 @@ Implemented:
 - [x] [Smooth Scrolling Everywhere (Forge)](https://www.curseforge.com/minecraft/mc-mods/smooth-scrolling-everywhere)
 - [x] [Stupid Horse Stand Still](https://www.curseforge.com/minecraft/mc-mods/stupid-horse-stand-still)
 - [x] [SwingThroughGrass](https://www.curseforge.com/minecraft/mc-mods/swingthroughgrass)
+- [x] [Tinkers OreDict Cache](https://www.curseforge.com/minecraft/mc-mods/tinkers-oredict-cache)
 - [x] [Villager Mantle Fix](https://www.curseforge.com/minecraft/mc-mods/villager-mantle-fix)
 
 Not Planned:
