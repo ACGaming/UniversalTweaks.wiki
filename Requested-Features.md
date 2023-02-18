@@ -65,6 +65,7 @@ Implemented:
 - [x] [FastWorkbench](https://www.curseforge.com/minecraft/mc-mods/fastworkbench)
 - [x] [Frame Void Patch (MC-59363)](https://www.curseforge.com/minecraft/mc-mods/frame-void-patch-mc-59363)
 - [x] [No Night Vision Flashing](https://www.curseforge.com/minecraft/mc-mods/no-nv-flash)
+- [x] [Shield Parry](https://www.curseforge.com/minecraft/mc-mods/parry)
 - [x] [Smooth Scrolling Everywhere (Forge)](https://www.curseforge.com/minecraft/mc-mods/smooth-scrolling-everywhere)
 - [x] [Stupid Horse Stand Still](https://www.curseforge.com/minecraft/mc-mods/stupid-horse-stand-still)
 - [x] [SwingThroughGrass](https://www.curseforge.com/minecraft/mc-mods/swingthroughgrass)
