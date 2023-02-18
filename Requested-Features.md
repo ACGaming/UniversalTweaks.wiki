@@ -45,6 +45,7 @@ Open:
 - [ ] [Simple Sweep](https://www.curseforge.com/minecraft/mc-mods/simple-sweep)
 - [ ] [Sit](https://www.curseforge.com/minecraft/mc-mods/sit)
 - [ ] [Sound Device Options](https://www.curseforge.com/minecraft/mc-mods/more-sound-config)
+- [ ] [Sound Reloader](https://www.curseforge.com/minecraft/mc-mods/sound-reloader)
 - [ ] [TipTheScales](https://www.curseforge.com/minecraft/mc-mods/tipthescales)
 - [ ] [Toast Control](https://www.curseforge.com/minecraft/mc-mods/toast-control)
 - [ ] [Yet Another Recipe Conflict Fixer (YARCF)](https://www.curseforge.com/minecraft/mc-mods/yarcf)
