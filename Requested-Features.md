@@ -40,6 +40,7 @@ Open:
 - [ ] [Oops! - Undo](https://www.curseforge.com/minecraft/mc-mods/oops)
 - [ ] [Pack Crash Info](https://www.curseforge.com/minecraft/mc-mods/pack-crash-info)
 - [ ] [RLTweaker2](https://www.curseforge.com/minecraft/mc-mods/rltweaker2)
+- [ ] [Rally Health](https://www.curseforge.com/minecraft/mc-mods/rally-health)
 - [ ] [RandomPatches (Forge)](https://www.curseforge.com/minecraft/mc-mods/randompatches-forge)
 - [ ] [RandomTweaks](https://www.curseforge.com/minecraft/mc-mods/randomtweaks)
 - [ ] [Raw Mouse Input](https://www.curseforge.com/minecraft/mc-mods/raw-input-1-12-2)
