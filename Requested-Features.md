@@ -39,6 +39,7 @@ Open:
 - [ ] [NoFog](https://www.curseforge.com/minecraft/mc-mods/nofog)
 - [ ] [Oops! - Undo](https://www.curseforge.com/minecraft/mc-mods/oops)
 - [ ] [Pack Crash Info](https://www.curseforge.com/minecraft/mc-mods/pack-crash-info)
+- [ ] [Purpur Patches](https://github.com/PurpurMC/Purpur/tree/ver/1.19.3/patches/server)
 - [ ] [RLTweaker2](https://www.curseforge.com/minecraft/mc-mods/rltweaker2)
 - [ ] [RandomPatches (Forge)](https://www.curseforge.com/minecraft/mc-mods/randompatches-forge)
 - [ ] [RandomTweaks](https://www.curseforge.com/minecraft/mc-mods/randomtweaks)
