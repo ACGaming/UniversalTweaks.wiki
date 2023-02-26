@@ -20,6 +20,7 @@ Open:
 - [ ] [EigenCraft Unofficial Patch](https://github.com/mrgrim/MUP)
 - [ ] [Elytra-Fix](https://www.curseforge.com/minecraft/mc-mods/elytra-fix)
 - [ ] [Enchantment Descriptions](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)
+- [ ] [ErebusFix](https://www.curseforge.com/minecraft/mc-mods/erebusfix)
 - [ ] [FastFurnace](https://www.curseforge.com/minecraft/mc-mods/fastfurnace)
 - [ ] [Follow Me](https://www.curseforge.com/minecraft/mc-mods/follow-me)
 - [ ] [Friendermite](https://www.curseforge.com/minecraft/mc-mods/friendermite)
