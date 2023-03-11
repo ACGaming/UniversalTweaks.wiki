@@ -32,6 +32,7 @@ Open:
 - [ ] [Lapis Stays in the Enchanting Table](https://www.curseforge.com/minecraft/mc-mods/lapis-stays-in-the-enchanting-table)
 - [ ] [Liquid Enchanting](https://www.curseforge.com/minecraft/mc-mods/liquid-enchanting)
 - [ ] [Main Menu Scale](https://www.curseforge.com/minecraft/mc-mods/main-menu-scale)
+- [ ] [McMouser](https://www.curseforge.com/minecraft/mc-mods/mcmouser)
 - [ ] [Mite2Shulker](https://www.curseforge.com/minecraft/mc-mods/mite2shulker)
 - [ ] [More Overlays](https://www.curseforge.com/minecraft/mc-mods/more-overlays)
 - [ ] [NaNPolice](https://www.curseforge.com/minecraft/mc-mods/nanpolice)
