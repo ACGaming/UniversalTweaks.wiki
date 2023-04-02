@@ -8,7 +8,6 @@ Open:
 - [ ] [Better Biome Blend](https://www.curseforge.com/minecraft/mc-mods/better-biome-blend)
 - [ ] [Better Invisibility](https://www.curseforge.com/minecraft/mc-mods/better-invisibility)
 - [ ] [Better Ping Display](https://www.curseforge.com/minecraft/mc-mods/better-ping-display)
-- [ ] [Better Placement](https://www.curseforge.com/minecraft/mc-mods/better-placement)
 - [ ] [BetterFps](https://www.curseforge.com/minecraft/mc-mods/betterfps)
 - [ ] [BlockDelayRemover](https://github.com/CleanroomMC/BlockDelayRemover)
 - [ ] [BlockDispenser](https://www.curseforge.com/minecraft/mc-mods/blockdispenser)
@@ -59,11 +58,11 @@ Open:
 - [ ] [Sound Reloader](https://www.curseforge.com/minecraft/mc-mods/sound-reloader)
 - [ ] [TinyInv](https://www.curseforge.com/minecraft/mc-mods/tinyinv)
 - [ ] [TipTheScales](https://www.curseforge.com/minecraft/mc-mods/tipthescales)
-- [ ] [Toast Control](https://www.curseforge.com/minecraft/mc-mods/toast-control)
 - [ ] [Ungrab Mouse](https://www.curseforge.com/minecraft/mc-mods/ungrab-mouse-mod)
 - [ ] [Yet Another Recipe Conflict Fixer (YARCF)](https://www.curseforge.com/minecraft/mc-mods/yarcf)
 
 Implemented:
+- [x] [Better Placement](https://www.curseforge.com/minecraft/mc-mods/better-placement)
 - [x] [BlockFire](https://modrinth.com/mod/blockfire)
 - [x] [ChunkGenLimiter](https://www.curseforge.com/minecraft/mc-mods/chunkgenlimited)
 - [x] [Classic Combat](https://www.curseforge.com/minecraft/mc-mods/classic-combat)
@@ -84,6 +83,7 @@ Implemented:
 - [x] [Stupid Horse Stand Still](https://www.curseforge.com/minecraft/mc-mods/stupid-horse-stand-still)
 - [x] [SwingThroughGrass](https://www.curseforge.com/minecraft/mc-mods/swingthroughgrass)
 - [x] [Tinkers OreDict Cache](https://www.curseforge.com/minecraft/mc-mods/tinkers-oredict-cache)
+- [x] [Toast Control](https://www.curseforge.com/minecraft/mc-mods/toast-control)
 - [x] [Villager Mantle Fix](https://www.curseforge.com/minecraft/mc-mods/villager-mantle-fix)
 
 Not Planned:
