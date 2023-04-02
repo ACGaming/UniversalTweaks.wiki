@@ -4,6 +4,7 @@ Open:
 - [ ] [AI Reducer](https://www.curseforge.com/minecraft/mc-mods/ai-reducer)
 - [ ] [AlwaysEat](https://www.curseforge.com/minecraft/mc-mods/alwayseat)
 - [ ] [Armor Points ++ / Health Stacking](https://www.curseforge.com/minecraft/mc-mods/armorpoints)
+- [ ] [Banner Patch](https://www.curseforge.com/minecraft/mc-mods/banner-patch)
 - [ ] [Better Biome Blend](https://www.curseforge.com/minecraft/mc-mods/better-biome-blend)
 - [ ] [Better Invisibility](https://www.curseforge.com/minecraft/mc-mods/better-invisibility)
 - [ ] [Better Ping Display](https://www.curseforge.com/minecraft/mc-mods/better-ping-display)
