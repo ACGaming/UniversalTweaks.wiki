@@ -10,7 +10,6 @@ Open:
 - [ ] [Better Ping Display](https://www.curseforge.com/minecraft/mc-mods/better-ping-display)
 - [ ] [BetterFps](https://www.curseforge.com/minecraft/mc-mods/betterfps)
 - [ ] [BlockDelayRemover](https://github.com/CleanroomMC/BlockDelayRemover)
-- [ ] [BlockDispenser](https://www.curseforge.com/minecraft/mc-mods/blockdispenser)
 - [ ] [Born in a Barn](https://www.curseforge.com/minecraft/mc-mods/born-in-a-barn)
 - [ ] [Chat Ping](https://www.curseforge.com/minecraft/mc-mods/chat-ping)
 - [ ] [Cherished Worlds (Forge)](https://www.curseforge.com/minecraft/mc-mods/cherished-worlds)
@@ -62,6 +61,7 @@ Open:
 
 Implemented:
 - [x] [Better Placement](https://www.curseforge.com/minecraft/mc-mods/better-placement)
+- [x] [BlockDispenser](https://www.curseforge.com/minecraft/mc-mods/blockdispenser)
 - [x] [BlockFire](https://modrinth.com/mod/blockfire)
 - [x] [ChunkGenLimiter](https://www.curseforge.com/minecraft/mc-mods/chunkgenlimited)
 - [x] [Classic Combat](https://www.curseforge.com/minecraft/mc-mods/classic-combat)
