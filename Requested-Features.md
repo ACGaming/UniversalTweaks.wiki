@@ -22,6 +22,7 @@ Open:
 - [ ] [Follow Me](https://www.curseforge.com/minecraft/mc-mods/follow-me)
 - [ ] [Friendermite](https://www.curseforge.com/minecraft/mc-mods/friendermite)
 - [ ] [Grimoire Mixins](https://github.com/CrucibleMC/Grimoire-Mixins-1.12.2)
+- [ ] [Item Borders](https://www.curseforge.com/minecraft/mc-mods/item-borders)
 - [ ] [Item Damage Rebalancer](https://www.curseforge.com/minecraft/mc-mods/item-damage-rebalancer)
 - [ ] [Just Sleep](https://www.curseforge.com/minecraft/mc-mods/just-sleep)
 - [ ] [KleeSlabs](https://www.curseforge.com/minecraft/mc-mods/kleeslabs)
