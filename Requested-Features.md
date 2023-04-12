@@ -28,6 +28,7 @@ Open:
 - [ ] [KleeSlabs](https://www.curseforge.com/minecraft/mc-mods/kleeslabs)
 - [ ] [Lan UPNP](https://www.curseforge.com/minecraft/mc-mods/lan-upnp)
 - [ ] [Lapis Stays in the Enchanting Table](https://www.curseforge.com/minecraft/mc-mods/lapis-stays-in-the-enchanting-table)
+- [ ] [Lightning Tweaks](https://www.curseforge.com/minecraft/mc-mods/lightning-tweaks)
 - [ ] [Liquid Enchanting](https://www.curseforge.com/minecraft/mc-mods/liquid-enchanting)
 - [ ] [Loot Beams](https://www.curseforge.com/minecraft/mc-mods/loot-beams)
 - [ ] [Main Menu Scale](https://www.curseforge.com/minecraft/mc-mods/main-menu-scale)
