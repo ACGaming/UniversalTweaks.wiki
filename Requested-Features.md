@@ -39,6 +39,7 @@ Open:
 - [ ] [NoDamI (No Damage Immunity)](https://www.curseforge.com/minecraft/mc-mods/nodami)
 - [ ] [NoFog](https://www.curseforge.com/minecraft/mc-mods/nofog)
 - [ ] [NoNausea](https://www.curseforge.com/minecraft/mc-mods/nonausea)
+- [ ] [Old Java Warning](https://github.com/criscky/OldJavaWarning/tree/1.12.2)
 - [ ] [Oops! - Undo](https://www.curseforge.com/minecraft/mc-mods/oops)
 - [ ] [Pack Crash Info](https://www.curseforge.com/minecraft/mc-mods/pack-crash-info)
 - [ ] [Paper Patches](https://github.com/PaperMC/Paper/tree/ver/1.12.2/Spigot-Server-Patches)
