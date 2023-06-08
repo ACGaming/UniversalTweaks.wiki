@@ -14,6 +14,7 @@ Open:
 - [ ] [Chat Ping](https://www.curseforge.com/minecraft/mc-mods/chat-ping)
 - [ ] [Cherished Worlds (Forge)](https://www.curseforge.com/minecraft/mc-mods/cherished-worlds)
 - [ ] [Client Tweaks](https://www.curseforge.com/minecraft/mc-mods/client-tweaks)
+- [ ] [Continue Button](https://www.curseforge.com/minecraft/mc-mods/continue-button)
 - [ ] [Damage Control](https://www.curseforge.com/minecraft/mc-mods/damage-control)
 - [ ] [Easy Shulker Access](https://www.curseforge.com/minecraft/mc-mods/easy-shulker-access)
 - [ ] [EigenCraft Unofficial Patch](https://github.com/mrgrim/MUP)
