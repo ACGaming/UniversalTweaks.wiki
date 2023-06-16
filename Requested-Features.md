@@ -23,6 +23,7 @@ Open:
 - [ ] [FastFurnace](https://www.curseforge.com/minecraft/mc-mods/fastfurnace)
 - [ ] [Follow Me](https://www.curseforge.com/minecraft/mc-mods/follow-me)
 - [ ] [Friendermite](https://www.curseforge.com/minecraft/mc-mods/friendermite)
+- [ ] [GUI Compass](https://www.curseforge.com/minecraft/mc-mods/gui-compass)
 - [ ] [Grimoire Mixins](https://github.com/CrucibleMC/Grimoire-Mixins-1.12.2)
 - [ ] [Item Borders](https://www.curseforge.com/minecraft/mc-mods/item-borders)
 - [ ] [Item Damage Rebalancer](https://www.curseforge.com/minecraft/mc-mods/item-damage-rebalancer)
@@ -55,11 +56,13 @@ Open:
 - [ ] [Regen Control](https://www.curseforge.com/minecraft/mc-mods/regen-controll)
 - [ ] [Simple Sweep](https://www.curseforge.com/minecraft/mc-mods/simple-sweep)
 - [ ] [Sit](https://www.curseforge.com/minecraft/mc-mods/sit)
+- [ ] [Softer Hay Bales](https://www.curseforge.com/minecraft/mc-mods/softer-hay-bales)
 - [ ] [Sound Device Options](https://www.curseforge.com/minecraft/mc-mods/more-sound-config)
 - [ ] [Sound Reloader](https://www.curseforge.com/minecraft/mc-mods/sound-reloader)
 - [ ] [TinyInv](https://www.curseforge.com/minecraft/mc-mods/tinyinv)
 - [ ] [TipTheScales](https://www.curseforge.com/minecraft/mc-mods/tipthescales)
 - [ ] [Ungrab Mouse](https://www.curseforge.com/minecraft/mc-mods/ungrab-mouse-mod)
+- [ ] [Weaker Spiderwebs](https://www.curseforge.com/minecraft/mc-mods/weaker-spiderwebs)
 - [ ] [Yet Another Recipe Conflict Fixer (YARCF)](https://www.curseforge.com/minecraft/mc-mods/yarcf)
 
 Implemented:
