@@ -3,6 +3,7 @@ List of mod functionalities that are requested to be integrated into Universal T
 Open:
 - [ ] [AI Reducer](https://www.curseforge.com/minecraft/mc-mods/ai-reducer)
 - [ ] [AlwaysEat](https://www.curseforge.com/minecraft/mc-mods/alwayseat)
+- [ ] [Archers are Cowards](https://www.curseforge.com/minecraft/mc-mods/archers-are-cowards)
 - [ ] [Armor Points ++ / Health Stacking](https://www.curseforge.com/minecraft/mc-mods/armorpoints)
 - [ ] [Banner Patch](https://www.curseforge.com/minecraft/mc-mods/banner-patch)
 - [ ] [BetterDrawHoveringText](https://www.curseforge.com/minecraft/mc-mods/betterdrawhoveringtext)
