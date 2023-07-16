@@ -76,6 +76,7 @@ Implemented:
 - [x] [Dark Redstone](https://www.curseforge.com/minecraft/mc-mods/darkredstone)
 - [x] [Diet Hoppers](https://www.curseforge.com/minecraft/mc-mods/diet-hoppers)
 - [x] [Ding](https://www.curseforge.com/minecraft/mc-mods/ding)
+- [x] [DupeFix Project](https://www.curseforge.com/minecraft/mc-mods/dupefix-project)
 - [x] [Easy Breeding](https://www.curseforge.com/minecraft/mc-mods/easy-breeding)
 - [x] [Elytra-Fix](https://www.curseforge.com/minecraft/mc-mods/elytra-fix)
 - [x] [Enable Cheats](https://www.curseforge.com/minecraft/mc-mods/enable-cheats)
@@ -97,6 +98,5 @@ Implemented:
 - [x] [Villager Mantle Fix](https://www.curseforge.com/minecraft/mc-mods/villager-mantle-fix)
 
 Not Planned:
-- [ ] ~~[DupeFix Project](https://www.curseforge.com/minecraft/mc-mods/dupefix-project)~~
 - [ ] ~~[Sledgehammer](https://www.curseforge.com/minecraft/mc-mods/sledgehammer)~~
 - [ ] ~~[燐/Hesperus](https://www.curseforge.com/minecraft/mc-mods/hesperus)~~
