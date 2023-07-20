@@ -18,7 +18,6 @@ Open:
 - [ ] [Easy Shulker Access](https://www.curseforge.com/minecraft/mc-mods/easy-shulker-access)
 - [ ] [EigenCraft Unofficial Patch](https://github.com/mrgrim/MUP)
 - [ ] [Enchantment Descriptions](https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions)
-- [ ] [FastFurnace](https://www.curseforge.com/minecraft/mc-mods/fastfurnace)
 - [ ] [Follow Me](https://www.curseforge.com/minecraft/mc-mods/follow-me)
 - [ ] [Friendermite](https://www.curseforge.com/minecraft/mc-mods/friendermite)
 - [ ] [GUI Compass](https://www.curseforge.com/minecraft/mc-mods/gui-compass)
@@ -46,12 +45,13 @@ Open:
 - [ ] [Pack Crash Info](https://www.curseforge.com/minecraft/mc-mods/pack-crash-info)
 - [ ] [Paper Patches](https://github.com/PaperMC/Paper/tree/ver/1.12.2/Spigot-Server-Patches)
 - [ ] [Purpur Patches](https://github.com/PurpurMC/Purpur/tree/ver/1.19.3/patches/server)
-- [ ] [RLTweaker2](https://www.curseforge.com/minecraft/mc-mods/rltweaker2)
 - [ ] [RandomPatches (Forge)](https://www.curseforge.com/minecraft/mc-mods/randompatches-forge)
 - [ ] [RandomTweaks](https://www.curseforge.com/minecraft/mc-mods/randomtweaks)
 - [ ] [Raw Mouse Input](https://www.curseforge.com/minecraft/mc-mods/raw-input-1-12-2)
 - [ ] [Reach Fix](https://www.curseforge.com/minecraft/mc-mods/reach-fix)
 - [ ] [Regen Control](https://www.curseforge.com/minecraft/mc-mods/regen-controll)
+- [ ] [RLMixins](https://www.curseforge.com/minecraft/mc-mods/rlmixins)
+- [ ] [RLTweaker2](https://www.curseforge.com/minecraft/mc-mods/rltweaker2)
 - [ ] [Simple Sweep](https://www.curseforge.com/minecraft/mc-mods/simple-sweep)
 - [ ] [Sit](https://www.curseforge.com/minecraft/mc-mods/sit)
 - [ ] [Softer Hay Bales](https://www.curseforge.com/minecraft/mc-mods/softer-hay-bales)
@@ -98,5 +98,6 @@ Implemented:
 - [x] [Villager Mantle Fix](https://www.curseforge.com/minecraft/mc-mods/villager-mantle-fix)
 
 Not Planned:
+- [ ] ~~[FastFurnace](https://www.curseforge.com/minecraft/mc-mods/fastfurnace)~~
 - [ ] ~~[Sledgehammer](https://www.curseforge.com/minecraft/mc-mods/sledgehammer)~~
 - [ ] ~~[燐/Hesperus](https://www.curseforge.com/minecraft/mc-mods/hesperus)~~
