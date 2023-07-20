@@ -5,7 +5,6 @@ Open:
 - [ ] [AlwaysEat](https://www.curseforge.com/minecraft/mc-mods/alwayseat)
 - [ ] [Archers are Cowards](https://www.curseforge.com/minecraft/mc-mods/archers-are-cowards)
 - [ ] [Armor Points ++ / Health Stacking](https://www.curseforge.com/minecraft/mc-mods/armorpoints)
-- [ ] [Banner Patch](https://www.curseforge.com/minecraft/mc-mods/banner-patch)
 - [ ] [BetterDrawHoveringText](https://www.curseforge.com/minecraft/mc-mods/betterdrawhoveringtext)
 - [ ] [Better Biome Blend](https://www.curseforge.com/minecraft/mc-mods/better-biome-blend)
 - [ ] [Better Invisibility](https://www.curseforge.com/minecraft/mc-mods/better-invisibility)
@@ -66,6 +65,7 @@ Open:
 - [ ] [Yet Another Recipe Conflict Fixer (YARCF)](https://www.curseforge.com/minecraft/mc-mods/yarcf)
 
 Implemented:
+- [x] [Banner Patch](https://www.curseforge.com/minecraft/mc-mods/banner-patch)
 - [x] [Better Placement](https://www.curseforge.com/minecraft/mc-mods/better-placement)
 - [x] [BlockDispenser](https://www.curseforge.com/minecraft/mc-mods/blockdispenser)
 - [x] [BlockFire](https://modrinth.com/mod/blockfire)
