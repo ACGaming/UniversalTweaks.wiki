@@ -9,7 +9,6 @@ Open:
 - [ ] [Better Invisibility](https://www.curseforge.com/minecraft/mc-mods/better-invisibility)
 - [ ] [Better Ping Display](https://www.curseforge.com/minecraft/mc-mods/better-ping-display)
 - [ ] [BetterFps](https://www.curseforge.com/minecraft/mc-mods/betterfps)
-- [ ] [Born in a Barn](https://www.curseforge.com/minecraft/mc-mods/born-in-a-barn)
 - [ ] [Chat Ping](https://www.curseforge.com/minecraft/mc-mods/chat-ping)
 - [ ] [Cherished Worlds (Forge)](https://www.curseforge.com/minecraft/mc-mods/cherished-worlds)
 - [ ] [Client Tweaks](https://www.curseforge.com/minecraft/mc-mods/client-tweaks)
@@ -98,6 +97,7 @@ Implemented:
 - [x] [Villager Mantle Fix](https://www.curseforge.com/minecraft/mc-mods/villager-mantle-fix)
 
 Not Planned:
+- [ ] ~~[Born in a Barn](https://www.curseforge.com/minecraft/mc-mods/born-in-a-barn)~~
 - [ ] ~~[FastFurnace](https://www.curseforge.com/minecraft/mc-mods/fastfurnace)~~
 - [ ] ~~[Sledgehammer](https://www.curseforge.com/minecraft/mc-mods/sledgehammer)~~
 - [ ] ~~[燐/Hesperus](https://www.curseforge.com/minecraft/mc-mods/hesperus)~~
