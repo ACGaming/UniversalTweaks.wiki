@@ -59,6 +59,7 @@ Open:
 - [ ] [Softer Hay Bales](https://www.curseforge.com/minecraft/mc-mods/softer-hay-bales)
 - [ ] [Sound Device Options](https://www.curseforge.com/minecraft/mc-mods/more-sound-config)
 - [ ] [Sound Reloader](https://www.curseforge.com/minecraft/mc-mods/sound-reloader)
+- [ ] [ThaumicAdditionsAgriCraftCompat](https://www.curseforge.com/minecraft/mc-mods/thaumicadditionsagricraftcompat)
 - [ ] [TinyInv](https://www.curseforge.com/minecraft/mc-mods/tinyinv)
 - [ ] [TipTheScales](https://www.curseforge.com/minecraft/mc-mods/tipthescales)
 - [ ] [Ungrab Mouse](https://www.curseforge.com/minecraft/mc-mods/ungrab-mouse-mod)
