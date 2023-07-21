@@ -32,6 +32,7 @@ Open:
 - [ ] [Loot Beams](https://www.curseforge.com/minecraft/mc-mods/loot-beams)
 - [ ] [Main Menu Scale](https://www.curseforge.com/minecraft/mc-mods/main-menu-scale)
 - [ ] [McMouser](https://www.curseforge.com/minecraft/mc-mods/mcmouser)
+- [ ] [Mini Effects](https://github.com/Snownee/MiniEffects/tree/1.12)
 - [ ] [Mite2Shulker](https://www.curseforge.com/minecraft/mc-mods/mite2shulker)
 - [ ] [More Overlays](https://www.curseforge.com/minecraft/mc-mods/more-overlays)
 - [ ] [NetherPortalFix](https://www.curseforge.com/minecraft/mc-mods/netherportalfix)
