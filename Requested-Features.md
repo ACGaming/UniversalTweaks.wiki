@@ -4,7 +4,6 @@ Open:
 - [ ] [AI Reducer](https://www.curseforge.com/minecraft/mc-mods/ai-reducer)
 - [ ] [Archers are Cowards](https://www.curseforge.com/minecraft/mc-mods/archers-are-cowards)
 - [ ] [Armor Points ++ / Health Stacking](https://www.curseforge.com/minecraft/mc-mods/armorpoints)
-- [ ] [BedFix](https://www.curseforge.com/minecraft/mc-mods/bedfix)
 - [ ] [BetterDrawHoveringText](https://www.curseforge.com/minecraft/mc-mods/betterdrawhoveringtext)
 - [ ] [Better Biome Blend](https://www.curseforge.com/minecraft/mc-mods/better-biome-blend)
 - [ ] [Better Invisibility](https://www.curseforge.com/minecraft/mc-mods/better-invisibility)
@@ -71,6 +70,7 @@ Open:
 Implemented:
 - [x] [AlwaysEat](https://www.curseforge.com/minecraft/mc-mods/alwayseat)
 - [x] [Banner Patch](https://www.curseforge.com/minecraft/mc-mods/banner-patch)
+- [x] [BedFix](https://www.curseforge.com/minecraft/mc-mods/bedfix)
 - [x] [Better Placement](https://www.curseforge.com/minecraft/mc-mods/better-placement)
 - [x] [BlockDispenser](https://www.curseforge.com/minecraft/mc-mods/blockdispenser)
 - [x] [BlockFire](https://modrinth.com/mod/blockfire)
