@@ -24,6 +24,7 @@ Open:
 - [ ] [Item Borders](https://www.curseforge.com/minecraft/mc-mods/item-borders)
 - [ ] [Item Damage Rebalancer](https://www.curseforge.com/minecraft/mc-mods/item-damage-rebalancer)
 - [ ] [Just Sleep](https://www.curseforge.com/minecraft/mc-mods/just-sleep)
+- [ ] [Keep XP Percentage](https://modrinth.com/mod/keep-xp-percentage)
 - [ ] [Keybind Description Fix](https://github.com/kappa-maintainer/KeybindDescFix)
 - [ ] [KleeSlabs](https://www.curseforge.com/minecraft/mc-mods/kleeslabs)
 - [ ] [Lan UPNP](https://www.curseforge.com/minecraft/mc-mods/lan-upnp)
