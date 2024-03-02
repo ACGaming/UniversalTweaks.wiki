@@ -53,8 +53,6 @@ Open:
 - [ ] [Raw Mouse Input](https://www.curseforge.com/minecraft/mc-mods/raw-input-1-12-2)
 - [ ] [Reach Fix](https://www.curseforge.com/minecraft/mc-mods/reach-fix)
 - [ ] [Regen Control](https://www.curseforge.com/minecraft/mc-mods/regen-controll)
-- [ ] [RLMixins](https://www.curseforge.com/minecraft/mc-mods/rlmixins)
-- [ ] [RLTweaker2](https://www.curseforge.com/minecraft/mc-mods/rltweaker2)
 - [ ] [Simple Sweep](https://www.curseforge.com/minecraft/mc-mods/simple-sweep)
 - [ ] [Sit](https://www.curseforge.com/minecraft/mc-mods/sit)
 - [ ] [Softer Hay Bales](https://www.curseforge.com/minecraft/mc-mods/softer-hay-bales)
@@ -106,5 +104,7 @@ Implemented:
 Not Planned:
 - [ ] ~~[Born in a Barn](https://www.curseforge.com/minecraft/mc-mods/born-in-a-barn)~~
 - [ ] ~~[FastFurnace](https://www.curseforge.com/minecraft/mc-mods/fastfurnace)~~
+- [ ] ~~[RLMixins](https://www.curseforge.com/minecraft/mc-mods/rlmixins)~~
+- [ ] ~~[RLTweaker2](https://www.curseforge.com/minecraft/mc-mods/rltweaker2)~~
 - [ ] ~~[Sledgehammer](https://www.curseforge.com/minecraft/mc-mods/sledgehammer)~~
 - [ ] ~~[燐/Hesperus](https://www.curseforge.com/minecraft/mc-mods/hesperus)~~
